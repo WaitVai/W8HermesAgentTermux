@@ -9,12 +9,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-9146ff.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Termux](https://img.shields.io/badge/Termux-Android-ff6b6b.svg?style=for-the-badge)](https://termux.com/)
 [![Version](https://img.shields.io/badge/version-v0.10.0-4ecdc4.svg?style=for-the-badge)](https://github.com/NousResearch/hermes-agent)
-[![Credit](https://img.shields.io/badge/Credit-W8Team%2FW8SOJIB-ffd93d.svg?style=for-the-badge)](https://github.com/NousResearch/hermes-agent)
+[![Credit](https://img.shields.io/badge/Credit-W8Team%2FWaitVai-ffd93d.svg?style=for-the-badge)](https://github.com/NousResearch/hermes-agent)
 
 **Transform your Android device into a powerful, learning AI assistant**
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=500&color=9146FF&center=true&vCenter=true&multiline=false&width=520&height=40&lines=W8HermesAgentTermux;%E2%98%A4+Hermes+Agent+for+Android;Self-evolving+AI+in+your+pocket;W8Team+%2F+W8SOJIB" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=500&color=9146FF&center=true&vCenter=true&multiline=false&width=520&height=40&lines=W8HermesAgentTermux;%E2%98%A4+Hermes+Agent+for+Android;Self-evolving+AI+in+your+pocket;W8Team+%2F+WaitVai" alt="Typing animation" />
 </h3>
 </div>
 
@@ -49,7 +49,7 @@ graph LR
 ### **Copy and paste this command in Termux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/W8SOJIB/W8HermesAgentTermux/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/WaitVai/W8HermesAgentTermux/main/install.sh | bash
 ```
 
 ## 🛠️ Manual Installation (Recommended)
@@ -59,7 +59,7 @@ pkg install git
 ```
 ```
 # 1. Clone this repository
-git clone https://github.com/W8SOJIB/W8HermesAgentTermux.git
+git clone https://github.com/WaitVai/W8HermesAgentTermux.git
 cd W8HermesAgentTermux
 
 # 2. Make the script executable
@@ -118,7 +118,7 @@ proot-distro login ubuntu
 
 ### 7️⃣ Run W8HermesAgentTermux (one command does it all)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/W8SOJIB/W8HermesAgentTermux/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/WaitVai/W8HermesAgentTermux/main/install.sh | bash
 ```
 
 ### 8️⃣ Start Hermes
@@ -182,7 +182,7 @@ Removes everything W8HermesAgentTermux created: the agent, the launcher, the PAT
 
 **One command:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/W8SOJIB/W8HermesAgentTermux/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/WaitVai/W8HermesAgentTermux/main/uninstall.sh | bash
 ```
 
 Or, if you cloned the repo:
@@ -269,7 +269,7 @@ ollama run gemma4:31b-cloud
 
 • Open Source Community - For the countless tools and libraries
 
-• [W8SOJIB](https://github.com/NousResearch/hermes-agent) / **W8Team** — Lead Developer of **W8HermesAgentTermux**
+• [WaitVai](https://github.com/NousResearch/hermes-agent) / **W8Team** — Lead Developer of **W8HermesAgentTermux**
 
 • You - For using and supporting this project! ❤️
 

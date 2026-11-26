@@ -3,12 +3,12 @@
 # =============================================================
 #   ☤ W8HermesAgentTermux — Hermes Agent Installer (Termux)
 #   Tool:  W8HermesAgentTermux
-#   Credit: W8Team / W8SOJIB
-#   Repo:  https://github.com/W8SOJIB/W8HermesAgentTermux
+#   Credit: W8Team / WaitVai
+#   Repo:  https://github.com/WaitVai/W8HermesAgentTermux
 # =============================================================
 #
 # Usage in Termux:
-#   curl -fsSL https://raw.githubusercontent.com/W8SOJIB/W8HermesAgentTermux/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/WaitVai/W8HermesAgentTermux/main/install.sh | bash
 #
 
 set -euo pipefail
@@ -30,7 +30,7 @@ export TZ=UTC
 echo -e "${CYN}=====================================================${RST}"
 echo -e "${GRN}         ☤ W8HermesAgentTermux INSTALLER ☤"
 echo -e "${CYN}=====================================================${RST}"
-echo -e "${GRN}       Tool: W8HermesAgentTermux | Credit: W8Team/W8SOJIB"
+echo -e "${GRN}       Tool: W8HermesAgentTermux | Credit: W8Team/WaitVai"
 echo -e "${CYN}=====================================================${RST}"
 echo ""
 
@@ -256,4 +256,4 @@ echo -e "${CYN}   proot-distro login $DISTRO${RST}"
 echo -e "${CYN}   cd hermes-agent && source venv/bin/activate${RST}"
 echo -e "${CYN}   hermes${RST}"
 echo ""
-echo -e "${GRN}💡 Need help? Visit: https://github.com/W8SOJIB/W8HermesAgentTermux${RST}"
+echo -e "${GRN}💡 Need help? Visit: https://github.com/WaitVai/W8HermesAgentTermux${RST}"

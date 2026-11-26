@@ -3,8 +3,8 @@
 # =============================================================
 #   ☤ W8HermesAgentTermux — Uninstaller (Termux)
 #   Tool:  W8HermesAgentTermux
-#   Credit: W8Team / W8SOJIB
-#   Repo:  https://github.com/W8SOJIB/W8HermesAgentTermux
+#   Credit: W8Team / WaitVai
+#   Repo:  https://github.com/WaitVai/W8HermesAgentTermux
 # =============================================================
 #
 # Removes everything W8HermesAgentTermux created:
@@ -15,7 +15,7 @@
 #   - then deletes this uninstaller + the cloned repo folder
 #
 # Usage in Termux:
-#   curl -fsSL https://raw.githubusercontent.com/W8SOJIB/W8HermesAgentTermux/main/uninstall.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/WaitVai/W8HermesAgentTermux/main/uninstall.sh | bash
 #
 
 set -uo pipefail   # NOT -e: we want to tolerate missing files
@@ -34,7 +34,7 @@ export TZ=UTC
 echo -e "${CYN}=====================================================${RST}"
 echo -e "${RED}       ☤ W8HermesAgentTermux UNINSTALLER ☤"
 echo -e "${CYN}=====================================================${RST}"
-echo -e "${GRN}   Tool: W8HermesAgentTermux | Credit: W8Team/W8SOJIB"
+echo -e "${GRN}   Tool: W8HermesAgentTermux | Credit: W8Team/WaitVai"
 echo -e "${CYN}=====================================================${RST}"
 echo ""
 
